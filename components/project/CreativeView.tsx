@@ -104,9 +104,8 @@ export default function CreativeView({ data }: { data?: any }) {
 
                 <div className="space-y-4">
                     <div>
-                        <p className="flex items-center gap-2 text-xs font-bold text-green-400 uppercase tracking-wider mb-3">
-                            <Check size={12} strokeWidth={4} /> Execution Do's
-                        </p>
+                        <h4 className="text-white font-bold mb-1">What&apos;s allowed</h4>
+                        <p className="text-xs text-[var(--text-secondary)]">Strict execution rules</p>
                         <ul className="space-y-3">
                             {['Use high-contrast monochromatic UI elements', 'Leverage glassmorphism for secondary overlays', 'Keep icons thin (1px stroke) and consistent'].map((item, i) => (
                                 <li key={i} className="flex gap-3 text-sm text-gray-300">
@@ -121,7 +120,7 @@ export default function CreativeView({ data }: { data?: any }) {
 
                     <div className="pt-4 border-t border-[var(--glass-border)]">
                         <p className="flex items-center gap-2 text-xs font-bold text-red-400 uppercase tracking-wider mb-3">
-                            <X size={12} strokeWidth={4} /> Execution Don'ts
+                            <X size={12} strokeWidth={4} /> Execution Don&apos;ts
                         </p>
                         <ul className="space-y-3">
                             {['No playful or rounded serif typography', 'Avoid vibrant multi-color gradients', 'Do not use generic stock illustrations'].map((item, i) => (

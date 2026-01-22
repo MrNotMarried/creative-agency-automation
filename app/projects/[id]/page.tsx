@@ -18,10 +18,12 @@ export default function ProjectPage({ params }: { params: { id: string } }) {
         const storedStrategy = localStorage.getItem('currentProjectStrategy');
         if (storedStrategy) {
             const parsedStrat = JSON.parse(storedStrategy);
-            setStrategy(parsedStrat);
-            if (!direction) generateDirection(parsedStrat);
-        }
-    }, []);
+            // Auto-trigger Direction Agent if we have strategy but no direction
+            if (storedStrategy && !direction && !loading) {
+                generateDirection(JSON.parse(storedStrategy));
+            }
+            // eslint-disable-next-line react-hooks/exhaustive-deps
+        }, []);
 
     const generateDirection = async (strat: any) => {
         setLoading(true);
