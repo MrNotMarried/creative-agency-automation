@@ -1,0 +1,32 @@
+
+> agency-automation@0.1.0 build
+> next build
+
+   ▲ Next.js 14.1.0
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/6) ...
+   Generating static pages (1/6)
+   Generating static pages (2/6)
+   Generating static pages (4/6)
+ ✓ Generating static pages (6/6)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /                                    174 B          91.1 kB
+├ ○ /_not-found                          882 B          85.1 kB
+├ λ /api/agent                           0 B                0 B
+├ λ /projects/[id]                       5.81 kB        96.8 kB
+└ ○ /projects/new                        3.72 kB        94.7 kB
++ First Load JS shared by all            84.2 kB
+  ├ chunks/69-4ab18395310823aa.js        28.9 kB
+  ├ chunks/fd9d1056-8274383bafd9d60d.js  53.4 kB
+  └ other shared chunks (total)          1.9 kB
+
+
+○  (Static)   prerendered as static content
+λ  (Dynamic)  server-rendered on demand using Node.js

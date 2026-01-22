@@ -22,8 +22,9 @@ export default function ProjectPage({ params }: { params: { id: string } }) {
             if (storedStrategy && !direction && !loading) {
                 generateDirection(JSON.parse(storedStrategy));
             }
-            // eslint-disable-next-line react-hooks/exhaustive-deps
-        }, []);
+        }
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, []);
 
     const generateDirection = async (strat: any) => {
         setLoading(true);
